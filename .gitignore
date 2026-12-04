@@ -1,0 +1,5 @@
+.env
+*.token
+*.pbix
+.DS_Store
+__pycache__/

@@ -1,0 +1,501 @@
+order_id,order_date,customer_id,customer_name,city,product_id,product_name,category,quantity,unit_price,unit_cost,discount_pct
+ORD00001,2025-03-29,C041,Customer 041,Delhi,P010,Monitor Stand,Furniture,5,2199,1200,0.0
+ORD00002,2025-07-14,C030,Customer 030,Mumbai,P003,Water Bottle,Home,3,399,160,0.15
+ORD00003,2025-06-16,C044,Customer 044,Mumbai,P004,Office Chair,Furniture,1,5499,3400,0.0
+ORD00004,2025-06-11,C052,Customer 052,Delhi,P001,Wireless Mouse,Electronics,4,799,420,0.05
+ORD00005,2025-10-18,C014,Customer 014,Bengaluru,P002,Keyboard,Electronics,3,1299,700,0.0
+ORD00006,2025-11-26,C026,Customer 026,Pune,P008,Backpack,Accessories,4,1499,760,0.0
+ORD00007,2025-05-07,C009,Customer 009,Surat,P005,Notebook Pack,Stationery,5,199,75,0.15
+ORD00008,2025-10-27,C048,Customer 048,Mumbai,P005,Notebook Pack,Stationery,4,199,75,0.15
+ORD00009,2025-04-23,C024,Customer 024,Jaipur,P007,USB-C Hub,Electronics,2,1899,1050,0.15
+ORD00010,2025-01-25,C006,Customer 006,Pune,P008,Backpack,Accessories,1,1499,760,0.0
+ORD00011,2025-12-15,C051,Customer 051,Surat,P003,Water Bottle,Home,4,399,160,0.15
+ORD00012,2025-07-15,C025,Customer 025,Delhi,P002,Keyboard,Electronics,5,1299,700,0.1
+ORD00013,2025-10-11,C017,Customer 017,Surat,P009,Pen Set,Stationery,1,149,45,0.0
+ORD00014,2025-05-17,C049,Customer 049,Bengaluru,P009,Pen Set,Stationery,3,149,45,0.0
+ORD00015,2025-03-22,C028,Customer 028,Jaipur,P005,Notebook Pack,Stationery,4,199,75,0.0
+ORD00016,2025-04-02,C033,Customer 033,Jaipur,P005,Notebook Pack,Stationery,5,199,75,0.0
+ORD00017,2025-11-24,C054,Customer 054,Jaipur,P005,Notebook Pack,Stationery,5,199,75,0.15
+ORD00018,2025-07-11,C010,Customer 010,Ahmedabad,P004,Office Chair,Furniture,2,5499,3400,0.15
+ORD00019,2025-01-01,C059,Customer 059,Delhi,P009,Pen Set,Stationery,5,149,45,0.05
+ORD00020,2025-02-27,C002,Customer 002,Ahmedabad,P008,Backpack,Accessories,3,1499,760,0.05
+ORD00021,2025-05-04,C004,Customer 004,Bengaluru,P004,Office Chair,Furniture,5,5499,3400,0.0
+ORD00022,2025-09-06,C047,Customer 047,Delhi,P002,Keyboard,Electronics,1,1299,700,0.15
+ORD00023,2025-12-04,C009,Customer 009,Surat,P003,Water Bottle,Home,4,399,160,0.15
+ORD00024,2025-09-28,C017,Customer 017,Surat,P003,Water Bottle,Home,5,399,160,0.1
+ORD00025,2025-10-04,C060,Customer 060,Mumbai,P004,Office Chair,Furniture,2,5499,3400,0.05
+ORD00026,2025-11-29,C043,Customer 043,Bengaluru,P007,USB-C Hub,Electronics,3,1899,1050,0.1
+ORD00027,2025-03-03,C029,Customer 029,Mumbai,P009,Pen Set,Stationery,2,149,45,0.0
+ORD00028,2025-01-11,C022,Customer 022,Pune,P002,Keyboard,Electronics,5,1299,700,0.15
+ORD00029,2025-04-23,C038,Customer 038,Mumbai,P004,Office Chair,Furniture,1,5499,3400,0.0
+ORD00030,2025-02-04,C015,Customer 015,Ahmedabad,P001,Wireless Mouse,Electronics,1,799,420,0.05
+ORD00031,2025-05-02,C033,Customer 033,Jaipur,P002,Keyboard,Electronics,3,1299,700,0.1
+ORD00032,2025-03-09,C035,Customer 035,Delhi,P004,Office Chair,Furniture,5,5499,3400,0.15
+ORD00033,2025-08-31,C016,Customer 016,Bengaluru,P008,Backpack,Accessories,4,1499,760,0.0
+ORD00034,2025-12-04,C007,Customer 007,Mumbai,P002,Keyboard,Electronics,4,1299,700,0.05
+ORD00035,2025-08-28,C027,Customer 027,Bengaluru,P007,USB-C Hub,Electronics,1,1899,1050,0.0
+ORD00036,2025-06-23,C026,Customer 026,Pune,P001,Wireless Mouse,Electronics,1,799,420,0.0
+ORD00037,2025-10-02,C013,Customer 013,Bengaluru,P004,Office Chair,Furniture,4,5499,3400,0.0
+ORD00038,2025-05-23,C012,Customer 012,Mumbai,P007,USB-C Hub,Electronics,4,1899,1050,0.0
+ORD00039,2025-10-09,C029,Customer 029,Mumbai,P002,Keyboard,Electronics,1,1299,700,0.0
+ORD00040,2025-01-08,C054,Customer 054,Jaipur,P009,Pen Set,Stationery,1,149,45,0.0
+ORD00041,2025-09-06,C027,Customer 027,Bengaluru,P003,Water Bottle,Home,4,399,160,0.0
+ORD00042,2025-01-31,C058,Customer 058,Bengaluru,P007,USB-C Hub,Electronics,2,1899,1050,0.1
+ORD00043,2025-05-16,C025,Customer 025,Delhi,P001,Wireless Mouse,Electronics,4,799,420,0.05
+ORD00044,2025-10-12,C045,Customer 045,Ahmedabad,P007,USB-C Hub,Electronics,4,1899,1050,0.0
+ORD00045,2025-04-22,C019,Customer 019,Hyderabad,P004,Office Chair,Furniture,1,5499,3400,0.15
+ORD00046,2025-06-10,C004,Customer 004,Bengaluru,P009,Pen Set,Stationery,1,149,45,0.0
+ORD00047,2025-09-15,C031,Customer 031,Surat,P010,Monitor Stand,Furniture,5,2199,1200,0.0
+ORD00048,2025-02-11,C033,Customer 033,Jaipur,P001,Wireless Mouse,Electronics,2,799,420,0.0
+ORD00049,2025-12-12,C005,Customer 005,Bengaluru,P010,Monitor Stand,Furniture,2,2199,1200,0.1
+ORD00050,2025-10-19,C057,Customer 057,Jaipur,P002,Keyboard,Electronics,2,1299,700,0.15
+ORD00051,2025-11-14,C003,Customer 003,Delhi,P010,Monitor Stand,Furniture,1,2199,1200,0.1
+ORD00052,2025-09-25,C037,Customer 037,Hyderabad,P010,Monitor Stand,Furniture,3,2199,1200,0.05
+ORD00053,2025-06-10,C043,Customer 043,Bengaluru,P004,Office Chair,Furniture,2,5499,3400,0.05
+ORD00054,2025-12-10,C009,Customer 009,Surat,P007,USB-C Hub,Electronics,3,1899,1050,0.1
+ORD00055,2025-02-07,C060,Customer 060,Mumbai,P006,Desk Lamp,Home,1,999,450,0.1
+ORD00056,2025-02-21,C037,Customer 037,Hyderabad,P010,Monitor Stand,Furniture,1,2199,1200,0.15
+ORD00057,2025-05-16,C033,Customer 033,Jaipur,P004,Office Chair,Furniture,2,5499,3400,0.05
+ORD00058,2025-05-06,C057,Customer 057,Jaipur,P002,Keyboard,Electronics,3,1299,700,0.05
+ORD00059,2025-10-06,C029,Customer 029,Mumbai,P003,Water Bottle,Home,3,399,160,0.15
+ORD00060,2025-12-08,C001,Customer 001,Mumbai,P009,Pen Set,Stationery,5,149,45,0.05
+ORD00061,2025-03-10,C057,Customer 057,Jaipur,P002,Keyboard,Electronics,3,1299,700,0.0
+ORD00062,2025-10-11,C048,Customer 048,Mumbai,P002,Keyboard,Electronics,2,1299,700,0.05
+ORD00063,2025-04-18,C039,Customer 039,Surat,P005,Notebook Pack,Stationery,3,199,75,0.0
+ORD00064,2025-09-08,C033,Customer 033,Jaipur,P005,Notebook Pack,Stationery,3,199,75,0.0
+ORD00065,2025-08-05,C041,Customer 041,Delhi,P002,Keyboard,Electronics,3,1299,700,0.0
+ORD00066,2025-03-08,C022,Customer 022,Pune,P001,Wireless Mouse,Electronics,3,799,420,0.0
+ORD00067,2025-12-28,C036,Customer 036,Ahmedabad,P008,Backpack,Accessories,4,1499,760,0.15
+ORD00068,2025-02-08,C008,Customer 008,Mumbai,P001,Wireless Mouse,Electronics,2,799,420,0.15
+ORD00069,2025-07-09,C054,Customer 054,Jaipur,P001,Wireless Mouse,Electronics,5,799,420,0.15
+ORD00070,2025-03-07,C028,Customer 028,Jaipur,P003,Water Bottle,Home,1,399,160,0.05
+ORD00071,2025-01-21,C058,Customer 058,Bengaluru,P006,Desk Lamp,Home,3,999,450,0.0
+ORD00072,2025-02-22,C043,Customer 043,Bengaluru,P004,Office Chair,Furniture,3,5499,3400,0.15
+ORD00073,2025-03-21,C040,Customer 040,Mumbai,P007,USB-C Hub,Electronics,2,1899,1050,0.0
+ORD00074,2025-07-31,C057,Customer 057,Jaipur,P003,Water Bottle,Home,1,399,160,0.0
+ORD00075,2025-07-30,C051,Customer 051,Surat,P006,Desk Lamp,Home,2,999,450,0.05
+ORD00076,2025-12-26,C051,Customer 051,Surat,P003,Water Bottle,Home,1,399,160,0.1
+ORD00077,2025-08-29,C055,Customer 055,Pune,P001,Wireless Mouse,Electronics,2,799,420,0.0
+ORD00078,2025-06-06,C023,Customer 023,Surat,P008,Backpack,Accessories,2,1499,760,0.0
+ORD00079,2025-04-09,C043,Customer 043,Bengaluru,P001,Wireless Mouse,Electronics,4,799,420,0.05
+ORD00080,2025-02-05,C056,Customer 056,Jaipur,P005,Notebook Pack,Stationery,3,199,75,0.05
+ORD00081,2025-12-14,C026,Customer 026,Pune,P009,Pen Set,Stationery,5,149,45,0.05
+ORD00082,2025-05-14,C008,Customer 008,Mumbai,P001,Wireless Mouse,Electronics,2,799,420,0.15
+ORD00083,2025-02-25,C003,Customer 003,Delhi,P005,Notebook Pack,Stationery,5,199,75,0.1
+ORD00084,2025-06-10,C047,Customer 047,Delhi,P006,Desk Lamp,Home,4,999,450,0.15
+ORD00085,2025-07-17,C008,Customer 008,Mumbai,P009,Pen Set,Stationery,5,149,45,0.0
+ORD00086,2025-12-29,C003,Customer 003,Delhi,P005,Notebook Pack,Stationery,4,199,75,0.0
+ORD00087,2025-10-03,C060,Customer 060,Mumbai,P009,Pen Set,Stationery,2,149,45,0.05
+ORD00088,2025-12-07,C005,Customer 005,Bengaluru,P007,USB-C Hub,Electronics,3,1899,1050,0.15
+ORD00089,2025-03-05,C043,Customer 043,Bengaluru,P006,Desk Lamp,Home,3,999,450,0.15
+ORD00090,2025-07-29,C043,Customer 043,Bengaluru,P005,Notebook Pack,Stationery,3,199,75,0.1
+ORD00091,2025-03-07,C036,Customer 036,Ahmedabad,P005,Notebook Pack,Stationery,2,199,75,0.1
+ORD00092,2025-03-31,C044,Customer 044,Mumbai,P007,USB-C Hub,Electronics,5,1899,1050,0.15
+ORD00093,2025-10-08,C026,Customer 026,Pune,P005,Notebook Pack,Stationery,1,199,75,0.05
+ORD00094,2025-08-09,C014,Customer 014,Bengaluru,P005,Notebook Pack,Stationery,5,199,75,0.15
+ORD00095,2025-08-15,C030,Customer 030,Mumbai,P006,Desk Lamp,Home,4,999,450,0.0
+ORD00096,2025-03-28,C031,Customer 031,Surat,P009,Pen Set,Stationery,1,149,45,0.05
+ORD00097,2025-11-21,C043,Customer 043,Bengaluru,P009,Pen Set,Stationery,5,149,45,0.05
+ORD00098,2025-05-01,C053,Customer 053,Hyderabad,P002,Keyboard,Electronics,3,1299,700,0.0
+ORD00099,2025-01-13,C010,Customer 010,Ahmedabad,P004,Office Chair,Furniture,1,5499,3400,0.0
+ORD00100,2025-02-07,C040,Customer 040,Mumbai,P008,Backpack,Accessories,4,1499,760,0.1
+ORD00101,2025-12-23,C013,Customer 013,Bengaluru,P010,Monitor Stand,Furniture,4,2199,1200,0.1
+ORD00102,2025-03-17,C016,Customer 016,Bengaluru,P007,USB-C Hub,Electronics,1,1899,1050,0.0
+ORD00103,2025-04-01,C015,Customer 015,Ahmedabad,P007,USB-C Hub,Electronics,5,1899,1050,0.1
+ORD00104,2025-05-08,C036,Customer 036,Ahmedabad,P001,Wireless Mouse,Electronics,1,799,420,0.1
+ORD00105,2025-08-26,C052,Customer 052,Delhi,P003,Water Bottle,Home,5,399,160,0.15
+ORD00106,2025-08-15,C021,Customer 021,Ahmedabad,P010,Monitor Stand,Furniture,5,2199,1200,0.15
+ORD00107,2025-10-08,C054,Customer 054,Jaipur,P007,USB-C Hub,Electronics,4,1899,1050,0.0
+ORD00108,2025-05-13,C029,Customer 029,Mumbai,P008,Backpack,Accessories,2,1499,760,0.05
+ORD00109,2025-11-17,C032,Customer 032,Mumbai,P009,Pen Set,Stationery,2,149,45,0.05
+ORD00110,2025-05-27,C005,Customer 005,Bengaluru,P008,Backpack,Accessories,2,1499,760,0.05
+ORD00111,2025-10-04,C021,Customer 021,Ahmedabad,P006,Desk Lamp,Home,1,999,450,0.0
+ORD00112,2025-07-16,C015,Customer 015,Ahmedabad,P003,Water Bottle,Home,2,399,160,0.0
+ORD00113,2025-07-28,C027,Customer 027,Bengaluru,P002,Keyboard,Electronics,3,1299,700,0.15
+ORD00114,2025-02-01,C027,Customer 027,Bengaluru,P008,Backpack,Accessories,2,1499,760,0.1
+ORD00115,2025-10-27,C058,Customer 058,Bengaluru,P007,USB-C Hub,Electronics,1,1899,1050,0.15
+ORD00116,2025-01-04,C031,Customer 031,Surat,P007,USB-C Hub,Electronics,3,1899,1050,0.05
+ORD00117,2025-08-03,C055,Customer 055,Pune,P007,USB-C Hub,Electronics,5,1899,1050,0.15
+ORD00118,2025-04-23,C058,Customer 058,Bengaluru,P010,Monitor Stand,Furniture,4,2199,1200,0.0
+ORD00119,2025-09-06,C028,Customer 028,Jaipur,P005,Notebook Pack,Stationery,1,199,75,0.1
+ORD00120,2025-12-14,C043,Customer 043,Bengaluru,P006,Desk Lamp,Home,4,999,450,0.0
+ORD00121,2025-03-07,C059,Customer 059,Delhi,P008,Backpack,Accessories,5,1499,760,0.15
+ORD00122,2025-07-21,C059,Customer 059,Delhi,P001,Wireless Mouse,Electronics,5,799,420,0.15
+ORD00123,2025-11-26,C006,Customer 006,Pune,P001,Wireless Mouse,Electronics,4,799,420,0.0
+ORD00124,2025-01-26,C012,Customer 012,Mumbai,P008,Backpack,Accessories,3,1499,760,0.1
+ORD00125,2025-08-21,C014,Customer 014,Bengaluru,P006,Desk Lamp,Home,3,999,450,0.05
+ORD00126,2025-08-04,C018,Customer 018,Bengaluru,P007,USB-C Hub,Electronics,3,1899,1050,0.0
+ORD00127,2025-10-04,C002,Customer 002,Ahmedabad,P008,Backpack,Accessories,1,1499,760,0.05
+ORD00128,2025-02-05,C042,Customer 042,Jaipur,P004,Office Chair,Furniture,1,5499,3400,0.0
+ORD00129,2025-01-11,C013,Customer 013,Bengaluru,P004,Office Chair,Furniture,5,5499,3400,0.0
+ORD00130,2025-08-31,C009,Customer 009,Surat,P004,Office Chair,Furniture,1,5499,3400,0.15
+ORD00131,2025-12-25,C030,Customer 030,Mumbai,P004,Office Chair,Furniture,3,5499,3400,0.05
+ORD00132,2025-11-07,C039,Customer 039,Surat,P003,Water Bottle,Home,1,399,160,0.0
+ORD00133,2025-10-24,C007,Customer 007,Mumbai,P005,Notebook Pack,Stationery,1,199,75,0.05
+ORD00134,2025-07-12,C044,Customer 044,Mumbai,P010,Monitor Stand,Furniture,4,2199,1200,0.0
+ORD00135,2025-12-20,C038,Customer 038,Mumbai,P002,Keyboard,Electronics,2,1299,700,0.0
+ORD00136,2025-12-17,C055,Customer 055,Pune,P005,Notebook Pack,Stationery,5,199,75,0.0
+ORD00137,2025-01-22,C051,Customer 051,Surat,P010,Monitor Stand,Furniture,3,2199,1200,0.15
+ORD00138,2025-07-09,C043,Customer 043,Bengaluru,P007,USB-C Hub,Electronics,1,1899,1050,0.15
+ORD00139,2025-08-04,C001,Customer 001,Mumbai,P006,Desk Lamp,Home,4,999,450,0.0
+ORD00140,2025-11-22,C024,Customer 024,Jaipur,P007,USB-C Hub,Electronics,4,1899,1050,0.0
+ORD00141,2025-09-25,C012,Customer 012,Mumbai,P007,USB-C Hub,Electronics,3,1899,1050,0.15
+ORD00142,2025-09-05,C050,Customer 050,Mumbai,P009,Pen Set,Stationery,4,149,45,0.1
+ORD00143,2025-06-15,C018,Customer 018,Bengaluru,P010,Monitor Stand,Furniture,2,2199,1200,0.0
+ORD00144,2025-08-19,C057,Customer 057,Jaipur,P005,Notebook Pack,Stationery,2,199,75,0.1
+ORD00145,2025-12-09,C040,Customer 040,Mumbai,P010,Monitor Stand,Furniture,4,2199,1200,0.05
+ORD00146,2025-06-16,C032,Customer 032,Mumbai,P001,Wireless Mouse,Electronics,2,799,420,0.1
+ORD00147,2025-05-13,C023,Customer 023,Surat,P004,Office Chair,Furniture,3,5499,3400,0.05
+ORD00148,2025-05-22,C045,Customer 045,Ahmedabad,P010,Monitor Stand,Furniture,5,2199,1200,0.0
+ORD00149,2025-02-13,C013,Customer 013,Bengaluru,P009,Pen Set,Stationery,2,149,45,0.1
+ORD00150,2025-05-04,C036,Customer 036,Ahmedabad,P008,Backpack,Accessories,4,1499,760,0.1
+ORD00151,2025-01-09,C051,Customer 051,Surat,P008,Backpack,Accessories,1,1499,760,0.05
+ORD00152,2025-12-21,C026,Customer 026,Pune,P004,Office Chair,Furniture,2,5499,3400,0.05
+ORD00153,2025-08-31,C024,Customer 024,Jaipur,P010,Monitor Stand,Furniture,5,2199,1200,0.15
+ORD00154,2025-10-09,C028,Customer 028,Jaipur,P006,Desk Lamp,Home,3,999,450,0.05
+ORD00155,2025-06-06,C018,Customer 018,Bengaluru,P008,Backpack,Accessories,3,1499,760,0.0
+ORD00156,2025-04-09,C047,Customer 047,Delhi,P002,Keyboard,Electronics,3,1299,700,0.0
+ORD00157,2025-12-20,C049,Customer 049,Bengaluru,P009,Pen Set,Stationery,2,149,45,0.0
+ORD00158,2025-09-05,C048,Customer 048,Mumbai,P004,Office Chair,Furniture,3,5499,3400,0.15
+ORD00159,2025-05-25,C039,Customer 039,Surat,P009,Pen Set,Stationery,1,149,45,0.0
+ORD00160,2025-07-04,C015,Customer 015,Ahmedabad,P005,Notebook Pack,Stationery,2,199,75,0.05
+ORD00161,2025-10-01,C046,Customer 046,Bengaluru,P001,Wireless Mouse,Electronics,2,799,420,0.05
+ORD00162,2025-10-11,C004,Customer 004,Bengaluru,P001,Wireless Mouse,Electronics,3,799,420,0.0
+ORD00163,2025-01-07,C007,Customer 007,Mumbai,P008,Backpack,Accessories,5,1499,760,0.05
+ORD00164,2025-08-14,C031,Customer 031,Surat,P008,Backpack,Accessories,3,1499,760,0.0
+ORD00165,2025-09-02,C017,Customer 017,Surat,P001,Wireless Mouse,Electronics,1,799,420,0.0
+ORD00166,2025-02-07,C032,Customer 032,Mumbai,P007,USB-C Hub,Electronics,5,1899,1050,0.0
+ORD00167,2025-10-16,C010,Customer 010,Ahmedabad,P003,Water Bottle,Home,3,399,160,0.0
+ORD00168,2025-10-13,C008,Customer 008,Mumbai,P004,Office Chair,Furniture,4,5499,3400,0.15
+ORD00169,2025-11-13,C051,Customer 051,Surat,P010,Monitor Stand,Furniture,2,2199,1200,0.15
+ORD00170,2025-08-15,C029,Customer 029,Mumbai,P007,USB-C Hub,Electronics,3,1899,1050,0.15
+ORD00171,2025-10-19,C020,Customer 020,Delhi,P007,USB-C Hub,Electronics,5,1899,1050,0.0
+ORD00172,2025-02-20,C048,Customer 048,Mumbai,P010,Monitor Stand,Furniture,2,2199,1200,0.0
+ORD00173,2025-02-11,C043,Customer 043,Bengaluru,P005,Notebook Pack,Stationery,2,199,75,0.0
+ORD00174,2025-02-08,C036,Customer 036,Ahmedabad,P003,Water Bottle,Home,2,399,160,0.0
+ORD00175,2025-12-19,C029,Customer 029,Mumbai,P007,USB-C Hub,Electronics,5,1899,1050,0.1
+ORD00176,2025-04-29,C003,Customer 003,Delhi,P005,Notebook Pack,Stationery,3,199,75,0.05
+ORD00177,2025-12-18,C005,Customer 005,Bengaluru,P008,Backpack,Accessories,2,1499,760,0.05
+ORD00178,2025-04-12,C043,Customer 043,Bengaluru,P010,Monitor Stand,Furniture,4,2199,1200,0.0
+ORD00179,2025-11-28,C015,Customer 015,Ahmedabad,P009,Pen Set,Stationery,2,149,45,0.05
+ORD00180,2025-01-31,C005,Customer 005,Bengaluru,P003,Water Bottle,Home,2,399,160,0.05
+ORD00181,2025-10-19,C048,Customer 048,Mumbai,P010,Monitor Stand,Furniture,3,2199,1200,0.1
+ORD00182,2025-12-19,C030,Customer 030,Mumbai,P002,Keyboard,Electronics,3,1299,700,0.1
+ORD00183,2025-10-04,C033,Customer 033,Jaipur,P005,Notebook Pack,Stationery,4,199,75,0.1
+ORD00184,2025-01-21,C039,Customer 039,Surat,P002,Keyboard,Electronics,4,1299,700,0.05
+ORD00185,2025-01-14,C017,Customer 017,Surat,P010,Monitor Stand,Furniture,1,2199,1200,0.0
+ORD00186,2025-01-11,C038,Customer 038,Mumbai,P010,Monitor Stand,Furniture,3,2199,1200,0.15
+ORD00187,2025-03-31,C049,Customer 049,Bengaluru,P001,Wireless Mouse,Electronics,4,799,420,0.15
+ORD00188,2025-05-23,C059,Customer 059,Delhi,P008,Backpack,Accessories,2,1499,760,0.15
+ORD00189,2025-09-09,C041,Customer 041,Delhi,P007,USB-C Hub,Electronics,1,1899,1050,0.1
+ORD00190,2025-06-20,C027,Customer 027,Bengaluru,P006,Desk Lamp,Home,3,999,450,0.0
+ORD00191,2025-07-30,C022,Customer 022,Pune,P003,Water Bottle,Home,4,399,160,0.05
+ORD00192,2025-10-09,C053,Customer 053,Hyderabad,P007,USB-C Hub,Electronics,1,1899,1050,0.1
+ORD00193,2025-05-10,C021,Customer 021,Ahmedabad,P002,Keyboard,Electronics,3,1299,700,0.0
+ORD00194,2025-09-21,C056,Customer 056,Jaipur,P007,USB-C Hub,Electronics,1,1899,1050,0.15
+ORD00195,2025-01-28,C027,Customer 027,Bengaluru,P008,Backpack,Accessories,2,1499,760,0.15
+ORD00196,2025-09-13,C040,Customer 040,Mumbai,P006,Desk Lamp,Home,4,999,450,0.0
+ORD00197,2025-10-09,C018,Customer 018,Bengaluru,P004,Office Chair,Furniture,2,5499,3400,0.05
+ORD00198,2025-12-24,C057,Customer 057,Jaipur,P008,Backpack,Accessories,4,1499,760,0.0
+ORD00199,2025-11-08,C041,Customer 041,Delhi,P001,Wireless Mouse,Electronics,2,799,420,0.0
+ORD00200,2025-01-08,C036,Customer 036,Ahmedabad,P005,Notebook Pack,Stationery,5,199,75,0.1
+ORD00201,2025-02-28,C015,Customer 015,Ahmedabad,P002,Keyboard,Electronics,4,1299,700,0.0
+ORD00202,2025-05-30,C032,Customer 032,Mumbai,P003,Water Bottle,Home,5,399,160,0.05
+ORD00203,2025-09-05,C054,Customer 054,Jaipur,P007,USB-C Hub,Electronics,4,1899,1050,0.0
+ORD00204,2025-03-16,C036,Customer 036,Ahmedabad,P008,Backpack,Accessories,4,1499,760,0.0
+ORD00205,2025-03-11,C033,Customer 033,Jaipur,P010,Monitor Stand,Furniture,1,2199,1200,0.05
+ORD00206,2025-09-17,C022,Customer 022,Pune,P007,USB-C Hub,Electronics,3,1899,1050,0.0
+ORD00207,2025-06-02,C047,Customer 047,Delhi,P005,Notebook Pack,Stationery,5,199,75,0.15
+ORD00208,2025-03-18,C056,Customer 056,Jaipur,P008,Backpack,Accessories,4,1499,760,0.15
+ORD00209,2025-06-20,C023,Customer 023,Surat,P008,Backpack,Accessories,5,1499,760,0.15
+ORD00210,2025-06-14,C030,Customer 030,Mumbai,P007,USB-C Hub,Electronics,2,1899,1050,0.0
+ORD00211,2025-04-30,C025,Customer 025,Delhi,P010,Monitor Stand,Furniture,4,2199,1200,0.0
+ORD00212,2025-08-31,C048,Customer 048,Mumbai,P006,Desk Lamp,Home,4,999,450,0.1
+ORD00213,2025-01-19,C032,Customer 032,Mumbai,P003,Water Bottle,Home,2,399,160,0.15
+ORD00214,2025-02-21,C022,Customer 022,Pune,P010,Monitor Stand,Furniture,4,2199,1200,0.0
+ORD00215,2025-08-22,C059,Customer 059,Delhi,P009,Pen Set,Stationery,1,149,45,0.0
+ORD00216,2025-12-02,C056,Customer 056,Jaipur,P007,USB-C Hub,Electronics,2,1899,1050,0.0
+ORD00217,2025-05-16,C051,Customer 051,Surat,P008,Backpack,Accessories,3,1499,760,0.15
+ORD00218,2025-02-11,C042,Customer 042,Jaipur,P007,USB-C Hub,Electronics,3,1899,1050,0.15
+ORD00219,2025-11-17,C021,Customer 021,Ahmedabad,P007,USB-C Hub,Electronics,4,1899,1050,0.15
+ORD00220,2025-02-05,C040,Customer 040,Mumbai,P001,Wireless Mouse,Electronics,2,799,420,0.05
+ORD00221,2025-02-16,C048,Customer 048,Mumbai,P004,Office Chair,Furniture,4,5499,3400,0.0
+ORD00222,2025-03-27,C029,Customer 029,Mumbai,P002,Keyboard,Electronics,3,1299,700,0.0
+ORD00223,2025-01-29,C021,Customer 021,Ahmedabad,P001,Wireless Mouse,Electronics,3,799,420,0.05
+ORD00224,2025-03-16,C028,Customer 028,Jaipur,P006,Desk Lamp,Home,2,999,450,0.15
+ORD00225,2025-12-16,C037,Customer 037,Hyderabad,P007,USB-C Hub,Electronics,2,1899,1050,0.0
+ORD00226,2025-11-09,C006,Customer 006,Pune,P003,Water Bottle,Home,4,399,160,0.15
+ORD00227,2025-10-26,C032,Customer 032,Mumbai,P004,Office Chair,Furniture,2,5499,3400,0.0
+ORD00228,2025-05-11,C041,Customer 041,Delhi,P008,Backpack,Accessories,4,1499,760,0.05
+ORD00229,2025-08-27,C058,Customer 058,Bengaluru,P001,Wireless Mouse,Electronics,3,799,420,0.15
+ORD00230,2025-08-15,C005,Customer 005,Bengaluru,P003,Water Bottle,Home,3,399,160,0.15
+ORD00231,2025-08-06,C041,Customer 041,Delhi,P005,Notebook Pack,Stationery,3,199,75,0.1
+ORD00232,2025-07-16,C013,Customer 013,Bengaluru,P005,Notebook Pack,Stationery,4,199,75,0.0
+ORD00233,2025-10-20,C025,Customer 025,Delhi,P004,Office Chair,Furniture,3,5499,3400,0.15
+ORD00234,2025-06-01,C045,Customer 045,Ahmedabad,P005,Notebook Pack,Stationery,1,199,75,0.1
+ORD00235,2025-10-17,C001,Customer 001,Mumbai,P005,Notebook Pack,Stationery,1,199,75,0.15
+ORD00236,2025-05-27,C054,Customer 054,Jaipur,P008,Backpack,Accessories,2,1499,760,0.15
+ORD00237,2025-11-22,C015,Customer 015,Ahmedabad,P006,Desk Lamp,Home,2,999,450,0.15
+ORD00238,2025-12-04,C044,Customer 044,Mumbai,P005,Notebook Pack,Stationery,2,199,75,0.0
+ORD00239,2025-08-14,C020,Customer 020,Delhi,P001,Wireless Mouse,Electronics,1,799,420,0.15
+ORD00240,2025-03-09,C047,Customer 047,Delhi,P006,Desk Lamp,Home,1,999,450,0.05
+ORD00241,2025-08-01,C048,Customer 048,Mumbai,P006,Desk Lamp,Home,2,999,450,0.0
+ORD00242,2025-10-04,C051,Customer 051,Surat,P003,Water Bottle,Home,3,399,160,0.15
+ORD00243,2025-05-20,C059,Customer 059,Delhi,P009,Pen Set,Stationery,2,149,45,0.05
+ORD00244,2025-06-01,C052,Customer 052,Delhi,P008,Backpack,Accessories,3,1499,760,0.0
+ORD00245,2025-03-14,C005,Customer 005,Bengaluru,P008,Backpack,Accessories,2,1499,760,0.1
+ORD00246,2025-02-16,C024,Customer 024,Jaipur,P009,Pen Set,Stationery,4,149,45,0.0
+ORD00247,2025-03-05,C035,Customer 035,Delhi,P005,Notebook Pack,Stationery,4,199,75,0.05
+ORD00248,2025-07-15,C038,Customer 038,Mumbai,P005,Notebook Pack,Stationery,3,199,75,0.0
+ORD00249,2025-01-13,C031,Customer 031,Surat,P004,Office Chair,Furniture,5,5499,3400,0.15
+ORD00250,2025-11-09,C059,Customer 059,Delhi,P006,Desk Lamp,Home,2,999,450,0.0
+ORD00251,2025-12-25,C059,Customer 059,Delhi,P008,Backpack,Accessories,3,1499,760,0.1
+ORD00252,2025-01-24,C009,Customer 009,Surat,P002,Keyboard,Electronics,1,1299,700,0.05
+ORD00253,2025-02-19,C008,Customer 008,Mumbai,P008,Backpack,Accessories,2,1499,760,0.15
+ORD00254,2025-08-21,C025,Customer 025,Delhi,P003,Water Bottle,Home,3,399,160,0.15
+ORD00255,2025-03-21,C038,Customer 038,Mumbai,P007,USB-C Hub,Electronics,4,1899,1050,0.0
+ORD00256,2025-07-28,C040,Customer 040,Mumbai,P008,Backpack,Accessories,3,1499,760,0.0
+ORD00257,2025-08-16,C014,Customer 014,Bengaluru,P006,Desk Lamp,Home,4,999,450,0.0
+ORD00258,2025-12-18,C007,Customer 007,Mumbai,P006,Desk Lamp,Home,3,999,450,0.15
+ORD00259,2025-07-23,C004,Customer 004,Bengaluru,P006,Desk Lamp,Home,3,999,450,0.0
+ORD00260,2025-08-21,C055,Customer 055,Pune,P002,Keyboard,Electronics,1,1299,700,0.0
+ORD00261,2025-01-26,C002,Customer 002,Ahmedabad,P010,Monitor Stand,Furniture,3,2199,1200,0.0
+ORD00262,2025-10-17,C051,Customer 051,Surat,P003,Water Bottle,Home,2,399,160,0.0
+ORD00263,2025-10-28,C014,Customer 014,Bengaluru,P009,Pen Set,Stationery,2,149,45,0.0
+ORD00264,2025-03-17,C050,Customer 050,Mumbai,P006,Desk Lamp,Home,5,999,450,0.0
+ORD00265,2025-03-16,C055,Customer 055,Pune,P005,Notebook Pack,Stationery,2,199,75,0.15
+ORD00266,2025-03-31,C052,Customer 052,Delhi,P005,Notebook Pack,Stationery,1,199,75,0.0
+ORD00267,2025-07-03,C001,Customer 001,Mumbai,P003,Water Bottle,Home,2,399,160,0.15
+ORD00268,2025-03-31,C002,Customer 002,Ahmedabad,P006,Desk Lamp,Home,3,999,450,0.0
+ORD00269,2025-08-04,C048,Customer 048,Mumbai,P003,Water Bottle,Home,5,399,160,0.0
+ORD00270,2025-08-18,C031,Customer 031,Surat,P002,Keyboard,Electronics,3,1299,700,0.15
+ORD00271,2025-08-20,C007,Customer 007,Mumbai,P010,Monitor Stand,Furniture,5,2199,1200,0.0
+ORD00272,2025-12-04,C003,Customer 003,Delhi,P010,Monitor Stand,Furniture,5,2199,1200,0.05
+ORD00273,2025-01-16,C042,Customer 042,Jaipur,P008,Backpack,Accessories,1,1499,760,0.1
+ORD00274,2025-12-18,C028,Customer 028,Jaipur,P007,USB-C Hub,Electronics,1,1899,1050,0.1
+ORD00275,2025-02-11,C005,Customer 005,Bengaluru,P008,Backpack,Accessories,3,1499,760,0.15
+ORD00276,2025-03-06,C005,Customer 005,Bengaluru,P003,Water Bottle,Home,3,399,160,0.15
+ORD00277,2025-12-31,C036,Customer 036,Ahmedabad,P010,Monitor Stand,Furniture,3,2199,1200,0.1
+ORD00278,2025-05-31,C034,Customer 034,Jaipur,P010,Monitor Stand,Furniture,4,2199,1200,0.15
+ORD00279,2025-02-20,C028,Customer 028,Jaipur,P010,Monitor Stand,Furniture,1,2199,1200,0.15
+ORD00280,2025-08-20,C028,Customer 028,Jaipur,P004,Office Chair,Furniture,2,5499,3400,0.1
+ORD00281,2025-08-21,C053,Customer 053,Hyderabad,P006,Desk Lamp,Home,4,999,450,0.1
+ORD00282,2025-08-07,C021,Customer 021,Ahmedabad,P002,Keyboard,Electronics,3,1299,700,0.05
+ORD00283,2025-12-18,C010,Customer 010,Ahmedabad,P006,Desk Lamp,Home,4,999,450,0.0
+ORD00284,2025-02-13,C054,Customer 054,Jaipur,P002,Keyboard,Electronics,1,1299,700,0.1
+ORD00285,2025-07-10,C048,Customer 048,Mumbai,P002,Keyboard,Electronics,2,1299,700,0.15
+ORD00286,2025-10-15,C038,Customer 038,Mumbai,P001,Wireless Mouse,Electronics,5,799,420,0.05
+ORD00287,2025-07-01,C027,Customer 027,Bengaluru,P002,Keyboard,Electronics,4,1299,700,0.0
+ORD00288,2025-06-09,C039,Customer 039,Surat,P005,Notebook Pack,Stationery,3,199,75,0.0
+ORD00289,2025-04-19,C033,Customer 033,Jaipur,P010,Monitor Stand,Furniture,2,2199,1200,0.1
+ORD00290,2025-02-25,C055,Customer 055,Pune,P004,Office Chair,Furniture,3,5499,3400,0.15
+ORD00291,2025-05-23,C008,Customer 008,Mumbai,P006,Desk Lamp,Home,5,999,450,0.0
+ORD00292,2025-10-15,C055,Customer 055,Pune,P007,USB-C Hub,Electronics,5,1899,1050,0.15
+ORD00293,2025-11-08,C002,Customer 002,Ahmedabad,P009,Pen Set,Stationery,3,149,45,0.0
+ORD00294,2025-12-26,C018,Customer 018,Bengaluru,P003,Water Bottle,Home,3,399,160,0.05
+ORD00295,2025-04-03,C001,Customer 001,Mumbai,P006,Desk Lamp,Home,2,999,450,0.15
+ORD00296,2025-03-14,C005,Customer 005,Bengaluru,P007,USB-C Hub,Electronics,1,1899,1050,0.0
+ORD00297,2025-07-12,C014,Customer 014,Bengaluru,P009,Pen Set,Stationery,4,149,45,0.1
+ORD00298,2025-07-09,C011,Customer 011,Ahmedabad,P006,Desk Lamp,Home,3,999,450,0.05
+ORD00299,2025-02-13,C039,Customer 039,Surat,P010,Monitor Stand,Furniture,1,2199,1200,0.0
+ORD00300,2025-11-13,C049,Customer 049,Bengaluru,P003,Water Bottle,Home,1,399,160,0.0
+ORD00301,2025-12-05,C029,Customer 029,Mumbai,P005,Notebook Pack,Stationery,4,199,75,0.1
+ORD00302,2025-08-01,C029,Customer 029,Mumbai,P010,Monitor Stand,Furniture,3,2199,1200,0.0
+ORD00303,2025-06-26,C008,Customer 008,Mumbai,P009,Pen Set,Stationery,4,149,45,0.0
+ORD00304,2025-12-14,C044,Customer 044,Mumbai,P005,Notebook Pack,Stationery,5,199,75,0.1
+ORD00305,2025-06-07,C043,Customer 043,Bengaluru,P009,Pen Set,Stationery,1,149,45,0.0
+ORD00306,2025-01-29,C039,Customer 039,Surat,P007,USB-C Hub,Electronics,1,1899,1050,0.0
+ORD00307,2025-03-12,C014,Customer 014,Bengaluru,P005,Notebook Pack,Stationery,3,199,75,0.05
+ORD00308,2025-01-04,C008,Customer 008,Mumbai,P006,Desk Lamp,Home,4,999,450,0.1
+ORD00309,2025-07-14,C009,Customer 009,Surat,P003,Water Bottle,Home,5,399,160,0.0
+ORD00310,2025-12-09,C036,Customer 036,Ahmedabad,P009,Pen Set,Stationery,3,149,45,0.0
+ORD00311,2025-01-22,C056,Customer 056,Jaipur,P007,USB-C Hub,Electronics,4,1899,1050,0.0
+ORD00312,2025-02-09,C059,Customer 059,Delhi,P008,Backpack,Accessories,3,1499,760,0.15
+ORD00313,2025-07-27,C037,Customer 037,Hyderabad,P007,USB-C Hub,Electronics,4,1899,1050,0.05
+ORD00314,2025-01-11,C026,Customer 026,Pune,P002,Keyboard,Electronics,3,1299,700,0.0
+ORD00315,2025-12-20,C030,Customer 030,Mumbai,P010,Monitor Stand,Furniture,3,2199,1200,0.0
+ORD00316,2025-02-24,C055,Customer 055,Pune,P007,USB-C Hub,Electronics,2,1899,1050,0.1
+ORD00317,2025-09-26,C026,Customer 026,Pune,P010,Monitor Stand,Furniture,1,2199,1200,0.1
+ORD00318,2025-06-23,C048,Customer 048,Mumbai,P005,Notebook Pack,Stationery,2,199,75,0.05
+ORD00319,2025-09-19,C005,Customer 005,Bengaluru,P003,Water Bottle,Home,1,399,160,0.15
+ORD00320,2025-06-28,C013,Customer 013,Bengaluru,P009,Pen Set,Stationery,3,149,45,0.0
+ORD00321,2025-03-16,C007,Customer 007,Mumbai,P004,Office Chair,Furniture,3,5499,3400,0.0
+ORD00322,2025-03-20,C039,Customer 039,Surat,P003,Water Bottle,Home,1,399,160,0.0
+ORD00323,2025-10-16,C030,Customer 030,Mumbai,P008,Backpack,Accessories,5,1499,760,0.1
+ORD00324,2025-11-22,C042,Customer 042,Jaipur,P010,Monitor Stand,Furniture,5,2199,1200,0.05
+ORD00325,2025-08-14,C010,Customer 010,Ahmedabad,P006,Desk Lamp,Home,1,999,450,0.1
+ORD00326,2025-06-05,C041,Customer 041,Delhi,P008,Backpack,Accessories,3,1499,760,0.15
+ORD00327,2025-09-17,C023,Customer 023,Surat,P001,Wireless Mouse,Electronics,1,799,420,0.05
+ORD00328,2025-01-20,C029,Customer 029,Mumbai,P008,Backpack,Accessories,1,1499,760,0.05
+ORD00329,2025-11-27,C005,Customer 005,Bengaluru,P005,Notebook Pack,Stationery,1,199,75,0.15
+ORD00330,2025-07-16,C033,Customer 033,Jaipur,P010,Monitor Stand,Furniture,4,2199,1200,0.15
+ORD00331,2025-01-22,C051,Customer 051,Surat,P009,Pen Set,Stationery,4,149,45,0.15
+ORD00332,2025-11-06,C021,Customer 021,Ahmedabad,P004,Office Chair,Furniture,4,5499,3400,0.15
+ORD00333,2025-08-19,C004,Customer 004,Bengaluru,P003,Water Bottle,Home,1,399,160,0.05
+ORD00334,2025-11-27,C033,Customer 033,Jaipur,P002,Keyboard,Electronics,2,1299,700,0.0
+ORD00335,2025-08-13,C046,Customer 046,Bengaluru,P004,Office Chair,Furniture,4,5499,3400,0.15
+ORD00336,2025-03-23,C040,Customer 040,Mumbai,P009,Pen Set,Stationery,3,149,45,0.05
+ORD00337,2025-07-29,C025,Customer 025,Delhi,P005,Notebook Pack,Stationery,3,199,75,0.15
+ORD00338,2025-11-20,C051,Customer 051,Surat,P001,Wireless Mouse,Electronics,3,799,420,0.0
+ORD00339,2025-10-13,C007,Customer 007,Mumbai,P006,Desk Lamp,Home,4,999,450,0.05
+ORD00340,2025-12-03,C047,Customer 047,Delhi,P005,Notebook Pack,Stationery,5,199,75,0.0
+ORD00341,2025-10-26,C006,Customer 006,Pune,P006,Desk Lamp,Home,2,999,450,0.05
+ORD00342,2025-12-24,C042,Customer 042,Jaipur,P005,Notebook Pack,Stationery,4,199,75,0.0
+ORD00343,2025-02-13,C046,Customer 046,Bengaluru,P010,Monitor Stand,Furniture,3,2199,1200,0.15
+ORD00344,2025-06-18,C042,Customer 042,Jaipur,P007,USB-C Hub,Electronics,2,1899,1050,0.15
+ORD00345,2025-12-10,C042,Customer 042,Jaipur,P002,Keyboard,Electronics,4,1299,700,0.15
+ORD00346,2025-07-05,C002,Customer 002,Ahmedabad,P006,Desk Lamp,Home,3,999,450,0.0
+ORD00347,2025-09-06,C022,Customer 022,Pune,P004,Office Chair,Furniture,2,5499,3400,0.0
+ORD00348,2025-02-09,C010,Customer 010,Ahmedabad,P003,Water Bottle,Home,3,399,160,0.0
+ORD00349,2025-10-04,C050,Customer 050,Mumbai,P009,Pen Set,Stationery,5,149,45,0.0
+ORD00350,2025-11-13,C057,Customer 057,Jaipur,P006,Desk Lamp,Home,2,999,450,0.15
+ORD00351,2025-03-25,C010,Customer 010,Ahmedabad,P007,USB-C Hub,Electronics,2,1899,1050,0.15
+ORD00352,2025-08-13,C047,Customer 047,Delhi,P003,Water Bottle,Home,1,399,160,0.1
+ORD00353,2025-05-02,C044,Customer 044,Mumbai,P006,Desk Lamp,Home,4,999,450,0.15
+ORD00354,2025-08-18,C049,Customer 049,Bengaluru,P005,Notebook Pack,Stationery,2,199,75,0.15
+ORD00355,2025-08-29,C020,Customer 020,Delhi,P004,Office Chair,Furniture,2,5499,3400,0.05
+ORD00356,2025-08-25,C029,Customer 029,Mumbai,P010,Monitor Stand,Furniture,3,2199,1200,0.1
+ORD00357,2025-08-03,C034,Customer 034,Jaipur,P009,Pen Set,Stationery,2,149,45,0.0
+ORD00358,2025-05-09,C009,Customer 009,Surat,P010,Monitor Stand,Furniture,1,2199,1200,0.1
+ORD00359,2025-02-22,C036,Customer 036,Ahmedabad,P006,Desk Lamp,Home,5,999,450,0.0
+ORD00360,2025-03-24,C006,Customer 006,Pune,P005,Notebook Pack,Stationery,3,199,75,0.1
+ORD00361,2025-08-12,C010,Customer 010,Ahmedabad,P009,Pen Set,Stationery,1,149,45,0.0
+ORD00362,2025-06-28,C057,Customer 057,Jaipur,P008,Backpack,Accessories,1,1499,760,0.1
+ORD00363,2025-09-15,C026,Customer 026,Pune,P001,Wireless Mouse,Electronics,3,799,420,0.0
+ORD00364,2025-07-11,C006,Customer 006,Pune,P007,USB-C Hub,Electronics,2,1899,1050,0.0
+ORD00365,2025-02-20,C060,Customer 060,Mumbai,P006,Desk Lamp,Home,3,999,450,0.0
+ORD00366,2025-05-27,C003,Customer 003,Delhi,P003,Water Bottle,Home,4,399,160,0.0
+ORD00367,2025-11-12,C029,Customer 029,Mumbai,P008,Backpack,Accessories,1,1499,760,0.0
+ORD00368,2025-04-21,C017,Customer 017,Surat,P001,Wireless Mouse,Electronics,2,799,420,0.15
+ORD00369,2025-08-05,C034,Customer 034,Jaipur,P010,Monitor Stand,Furniture,1,2199,1200,0.05
+ORD00370,2025-03-04,C020,Customer 020,Delhi,P004,Office Chair,Furniture,1,5499,3400,0.0
+ORD00371,2025-11-15,C041,Customer 041,Delhi,P007,USB-C Hub,Electronics,4,1899,1050,0.0
+ORD00372,2025-09-13,C054,Customer 054,Jaipur,P002,Keyboard,Electronics,5,1299,700,0.15
+ORD00373,2025-09-21,C041,Customer 041,Delhi,P001,Wireless Mouse,Electronics,5,799,420,0.0
+ORD00374,2025-08-08,C019,Customer 019,Hyderabad,P003,Water Bottle,Home,1,399,160,0.15
+ORD00375,2025-10-20,C016,Customer 016,Bengaluru,P006,Desk Lamp,Home,4,999,450,0.0
+ORD00376,2025-07-04,C034,Customer 034,Jaipur,P002,Keyboard,Electronics,1,1299,700,0.15
+ORD00377,2025-09-17,C033,Customer 033,Jaipur,P009,Pen Set,Stationery,5,149,45,0.0
+ORD00378,2025-08-29,C056,Customer 056,Jaipur,P007,USB-C Hub,Electronics,1,1899,1050,0.1
+ORD00379,2025-01-09,C017,Customer 017,Surat,P006,Desk Lamp,Home,3,999,450,0.0
+ORD00380,2025-12-03,C016,Customer 016,Bengaluru,P006,Desk Lamp,Home,1,999,450,0.15
+ORD00381,2025-01-23,C009,Customer 009,Surat,P006,Desk Lamp,Home,3,999,450,0.15
+ORD00382,2025-11-26,C053,Customer 053,Hyderabad,P006,Desk Lamp,Home,2,999,450,0.1
+ORD00383,2025-04-04,C041,Customer 041,Delhi,P008,Backpack,Accessories,2,1499,760,0.0
+ORD00384,2025-05-31,C003,Customer 003,Delhi,P008,Backpack,Accessories,2,1499,760,0.0
+ORD00385,2025-01-22,C057,Customer 057,Jaipur,P004,Office Chair,Furniture,3,5499,3400,0.05
+ORD00386,2025-10-06,C026,Customer 026,Pune,P009,Pen Set,Stationery,4,149,45,0.05
+ORD00387,2025-11-28,C049,Customer 049,Bengaluru,P001,Wireless Mouse,Electronics,2,799,420,0.05
+ORD00388,2025-01-25,C056,Customer 056,Jaipur,P006,Desk Lamp,Home,3,999,450,0.05
+ORD00389,2025-07-08,C052,Customer 052,Delhi,P002,Keyboard,Electronics,4,1299,700,0.1
+ORD00390,2025-07-17,C058,Customer 058,Bengaluru,P008,Backpack,Accessories,3,1499,760,0.0
+ORD00391,2025-09-12,C045,Customer 045,Ahmedabad,P008,Backpack,Accessories,3,1499,760,0.15
+ORD00392,2025-02-12,C052,Customer 052,Delhi,P005,Notebook Pack,Stationery,4,199,75,0.0
+ORD00393,2025-04-03,C039,Customer 039,Surat,P007,USB-C Hub,Electronics,5,1899,1050,0.05
+ORD00394,2025-02-10,C007,Customer 007,Mumbai,P006,Desk Lamp,Home,3,999,450,0.05
+ORD00395,2025-11-05,C029,Customer 029,Mumbai,P005,Notebook Pack,Stationery,4,199,75,0.0
+ORD00396,2025-08-17,C023,Customer 023,Surat,P008,Backpack,Accessories,1,1499,760,0.05
+ORD00397,2025-05-21,C028,Customer 028,Jaipur,P010,Monitor Stand,Furniture,1,2199,1200,0.0
+ORD00398,2025-09-20,C024,Customer 024,Jaipur,P007,USB-C Hub,Electronics,2,1899,1050,0.0
+ORD00399,2025-11-08,C055,Customer 055,Pune,P003,Water Bottle,Home,4,399,160,0.0
+ORD00400,2025-05-01,C005,Customer 005,Bengaluru,P003,Water Bottle,Home,3,399,160,0.05
+ORD00401,2025-01-17,C037,Customer 037,Hyderabad,P007,USB-C Hub,Electronics,5,1899,1050,0.0
+ORD00402,2025-07-10,C024,Customer 024,Jaipur,P008,Backpack,Accessories,4,1499,760,0.0
+ORD00403,2025-09-29,C009,Customer 009,Surat,P010,Monitor Stand,Furniture,3,2199,1200,0.1
+ORD00404,2025-05-23,C042,Customer 042,Jaipur,P006,Desk Lamp,Home,2,999,450,0.0
+ORD00405,2025-04-06,C048,Customer 048,Mumbai,P001,Wireless Mouse,Electronics,4,799,420,0.15
+ORD00406,2025-10-15,C059,Customer 059,Delhi,P007,USB-C Hub,Electronics,1,1899,1050,0.05
+ORD00407,2025-08-17,C046,Customer 046,Bengaluru,P005,Notebook Pack,Stationery,2,199,75,0.15
+ORD00408,2025-09-09,C045,Customer 045,Ahmedabad,P005,Notebook Pack,Stationery,2,199,75,0.0
+ORD00409,2025-02-07,C055,Customer 055,Pune,P003,Water Bottle,Home,4,399,160,0.0
+ORD00410,2025-12-16,C006,Customer 006,Pune,P008,Backpack,Accessories,3,1499,760,0.05
+ORD00411,2025-10-05,C036,Customer 036,Ahmedabad,P002,Keyboard,Electronics,3,1299,700,0.05
+ORD00412,2025-12-30,C046,Customer 046,Bengaluru,P003,Water Bottle,Home,2,399,160,0.05
+ORD00413,2025-03-04,C015,Customer 015,Ahmedabad,P009,Pen Set,Stationery,2,149,45,0.0
+ORD00414,2025-09-10,C051,Customer 051,Surat,P004,Office Chair,Furniture,1,5499,3400,0.05
+ORD00415,2025-07-08,C037,Customer 037,Hyderabad,P009,Pen Set,Stationery,4,149,45,0.15
+ORD00416,2025-02-14,C040,Customer 040,Mumbai,P003,Water Bottle,Home,1,399,160,0.05
+ORD00417,2025-09-03,C046,Customer 046,Bengaluru,P007,USB-C Hub,Electronics,5,1899,1050,0.1
+ORD00418,2025-10-22,C053,Customer 053,Hyderabad,P007,USB-C Hub,Electronics,1,1899,1050,0.0
+ORD00419,2025-02-07,C042,Customer 042,Jaipur,P006,Desk Lamp,Home,4,999,450,0.1
+ORD00420,2025-03-07,C023,Customer 023,Surat,P009,Pen Set,Stationery,5,149,45,0.15
+ORD00421,2025-03-08,C050,Customer 050,Mumbai,P003,Water Bottle,Home,4,399,160,0.15
+ORD00422,2025-03-05,C054,Customer 054,Jaipur,P001,Wireless Mouse,Electronics,5,799,420,0.0
+ORD00423,2025-03-24,C011,Customer 011,Ahmedabad,P005,Notebook Pack,Stationery,3,199,75,0.0
+ORD00424,2025-05-26,C034,Customer 034,Jaipur,P006,Desk Lamp,Home,1,999,450,0.05
+ORD00425,2025-10-10,C041,Customer 041,Delhi,P004,Office Chair,Furniture,3,5499,3400,0.0
+ORD00426,2025-10-01,C040,Customer 040,Mumbai,P005,Notebook Pack,Stationery,1,199,75,0.15
+ORD00427,2025-10-25,C038,Customer 038,Mumbai,P003,Water Bottle,Home,2,399,160,0.0
+ORD00428,2025-11-06,C047,Customer 047,Delhi,P010,Monitor Stand,Furniture,3,2199,1200,0.15
+ORD00429,2025-01-15,C053,Customer 053,Hyderabad,P001,Wireless Mouse,Electronics,1,799,420,0.0
+ORD00430,2025-11-30,C017,Customer 017,Surat,P010,Monitor Stand,Furniture,2,2199,1200,0.15
+ORD00431,2025-11-24,C040,Customer 040,Mumbai,P007,USB-C Hub,Electronics,1,1899,1050,0.1
+ORD00432,2025-11-25,C019,Customer 019,Hyderabad,P009,Pen Set,Stationery,3,149,45,0.1
+ORD00433,2025-12-17,C052,Customer 052,Delhi,P004,Office Chair,Furniture,4,5499,3400,0.05
+ORD00434,2025-12-19,C005,Customer 005,Bengaluru,P008,Backpack,Accessories,1,1499,760,0.0
+ORD00435,2025-09-05,C027,Customer 027,Bengaluru,P008,Backpack,Accessories,4,1499,760,0.0
+ORD00436,2025-03-15,C039,Customer 039,Surat,P006,Desk Lamp,Home,3,999,450,0.05
+ORD00437,2025-03-08,C026,Customer 026,Pune,P006,Desk Lamp,Home,3,999,450,0.15
+ORD00438,2025-06-13,C007,Customer 007,Mumbai,P009,Pen Set,Stationery,2,149,45,0.1
+ORD00439,2025-08-19,C018,Customer 018,Bengaluru,P002,Keyboard,Electronics,2,1299,700,0.0
+ORD00440,2025-05-29,C004,Customer 004,Bengaluru,P002,Keyboard,Electronics,4,1299,700,0.15
+ORD00441,2025-03-23,C016,Customer 016,Bengaluru,P007,USB-C Hub,Electronics,3,1899,1050,0.15
+ORD00442,2025-03-23,C013,Customer 013,Bengaluru,P006,Desk Lamp,Home,4,999,450,0.15
+ORD00443,2025-06-07,C032,Customer 032,Mumbai,P008,Backpack,Accessories,4,1499,760,0.0
+ORD00444,2025-09-16,C026,Customer 026,Pune,P002,Keyboard,Electronics,4,1299,700,0.0
+ORD00445,2025-06-30,C038,Customer 038,Mumbai,P004,Office Chair,Furniture,1,5499,3400,0.0
+ORD00446,2025-11-02,C032,Customer 032,Mumbai,P005,Notebook Pack,Stationery,4,199,75,0.05
+ORD00447,2025-02-25,C001,Customer 001,Mumbai,P009,Pen Set,Stationery,4,149,45,0.0
+ORD00448,2025-07-07,C047,Customer 047,Delhi,P005,Notebook Pack,Stationery,4,199,75,0.05
+ORD00449,2025-01-27,C026,Customer 026,Pune,P001,Wireless Mouse,Electronics,5,799,420,0.15
+ORD00450,2025-10-11,C024,Customer 024,Jaipur,P004,Office Chair,Furniture,3,5499,3400,0.0
+ORD00451,2025-08-19,C033,Customer 033,Jaipur,P007,USB-C Hub,Electronics,5,1899,1050,0.05
+ORD00452,2025-11-09,C044,Customer 044,Mumbai,P010,Monitor Stand,Furniture,1,2199,1200,0.0
+ORD00453,2025-07-11,C026,Customer 026,Pune,P002,Keyboard,Electronics,3,1299,700,0.15
+ORD00454,2025-03-15,C049,Customer 049,Bengaluru,P006,Desk Lamp,Home,2,999,450,0.15
+ORD00455,2025-09-14,C026,Customer 026,Pune,P009,Pen Set,Stationery,1,149,45,0.0
+ORD00456,2025-06-20,C009,Customer 009,Surat,P001,Wireless Mouse,Electronics,4,799,420,0.15
+ORD00457,2025-11-07,C010,Customer 010,Ahmedabad,P008,Backpack,Accessories,5,1499,760,0.0
+ORD00458,2025-11-10,C060,Customer 060,Mumbai,P006,Desk Lamp,Home,3,999,450,0.0
+ORD00459,2025-06-03,C040,Customer 040,Mumbai,P007,USB-C Hub,Electronics,5,1899,1050,0.05
+ORD00460,2025-09-18,C054,Customer 054,Jaipur,P009,Pen Set,Stationery,5,149,45,0.1
+ORD00461,2025-09-01,C020,Customer 020,Delhi,P010,Monitor Stand,Furniture,1,2199,1200,0.05
+ORD00462,2025-02-26,C044,Customer 044,Mumbai,P006,Desk Lamp,Home,4,999,450,0.15
+ORD00463,2025-12-19,C051,Customer 051,Surat,P005,Notebook Pack,Stationery,1,199,75,0.15
+ORD00464,2025-12-02,C017,Customer 017,Surat,P008,Backpack,Accessories,5,1499,760,0.15
+ORD00465,2025-01-27,C047,Customer 047,Delhi,P004,Office Chair,Furniture,5,5499,3400,0.1
+ORD00466,2025-11-19,C034,Customer 034,Jaipur,P003,Water Bottle,Home,5,399,160,0.1
+ORD00467,2025-12-15,C053,Customer 053,Hyderabad,P003,Water Bottle,Home,2,399,160,0.0
+ORD00468,2025-02-26,C045,Customer 045,Ahmedabad,P010,Monitor Stand,Furniture,2,2199,1200,0.0
+ORD00469,2025-08-03,C021,Customer 021,Ahmedabad,P008,Backpack,Accessories,2,1499,760,0.1
+ORD00470,2025-09-14,C027,Customer 027,Bengaluru,P004,Office Chair,Furniture,5,5499,3400,0.1
+ORD00471,2025-03-12,C046,Customer 046,Bengaluru,P001,Wireless Mouse,Electronics,5,799,420,0.0
+ORD00472,2025-12-06,C021,Customer 021,Ahmedabad,P009,Pen Set,Stationery,4,149,45,0.15
+ORD00473,2025-03-30,C021,Customer 021,Ahmedabad,P007,USB-C Hub,Electronics,4,1899,1050,0.15
+ORD00474,2025-07-01,C035,Customer 035,Delhi,P006,Desk Lamp,Home,3,999,450,0.15
+ORD00475,2025-05-07,C013,Customer 013,Bengaluru,P008,Backpack,Accessories,3,1499,760,0.15
+ORD00476,2025-06-02,C015,Customer 015,Ahmedabad,P005,Notebook Pack,Stationery,3,199,75,0.0
+ORD00477,2025-09-03,C021,Customer 021,Ahmedabad,P008,Backpack,Accessories,3,1499,760,0.15
+ORD00478,2025-03-04,C019,Customer 019,Hyderabad,P005,Notebook Pack,Stationery,5,199,75,0.15
+ORD00479,2025-07-22,C058,Customer 058,Bengaluru,P007,USB-C Hub,Electronics,3,1899,1050,0.0
+ORD00480,2025-05-28,C003,Customer 003,Delhi,P005,Notebook Pack,Stationery,1,199,75,0.05
+ORD00481,2025-05-12,C042,Customer 042,Jaipur,P008,Backpack,Accessories,4,1499,760,0.0
+ORD00482,2025-10-03,C053,Customer 053,Hyderabad,P004,Office Chair,Furniture,3,5499,3400,0.15
+ORD00483,2025-02-25,C009,Customer 009,Surat,P005,Notebook Pack,Stationery,5,199,75,0.15
+ORD00484,2025-01-26,C016,Customer 016,Bengaluru,P004,Office Chair,Furniture,5,5499,3400,0.0
+ORD00485,2025-02-21,C004,Customer 004,Bengaluru,P004,Office Chair,Furniture,4,5499,3400,0.05
+ORD00486,2025-12-15,C007,Customer 007,Mumbai,P008,Backpack,Accessories,2,1499,760,0.0
+ORD00487,2025-03-22,C060,Customer 060,Mumbai,P009,Pen Set,Stationery,4,149,45,0.1
+ORD00488,2025-04-13,C042,Customer 042,Jaipur,P008,Backpack,Accessories,3,1499,760,0.05
+ORD00489,2025-01-31,C042,Customer 042,Jaipur,P005,Notebook Pack,Stationery,1,199,75,0.15
+ORD00490,2025-01-20,C035,Customer 035,Delhi,P004,Office Chair,Furniture,2,5499,3400,0.1
+ORD00491,2025-01-19,C060,Customer 060,Mumbai,P003,Water Bottle,Home,4,399,160,0.1
+ORD00492,2025-05-29,C060,Customer 060,Mumbai,P003,Water Bottle,Home,1,399,160,0.0
+ORD00493,2025-11-05,C037,Customer 037,Hyderabad,P005,Notebook Pack,Stationery,1,199,75,0.05
+ORD00494,2025-11-25,C030,Customer 030,Mumbai,P005,Notebook Pack,Stationery,5,199,75,0.15
+ORD00495,2025-03-10,C057,Customer 057,Jaipur,P008,Backpack,Accessories,5,1499,760,0.1
+ORD00496,2025-02-27,C013,Customer 013,Bengaluru,P005,Notebook Pack,Stationery,3,199,75,0.0
+ORD00497,2025-05-12,C042,Customer 042,Jaipur,P008,Backpack,Accessories,2,1499,760,0.0
+ORD00498,2025-06-01,C051,Customer 051,Surat,P006,Desk Lamp,Home,5,999,450,0.0
+ORD00499,2025-11-24,C040,Customer 040,Mumbai,P003,Water Bottle,Home,4,399,160,0.1
+ORD00500,2025-02-14,C021,Customer 021,Ahmedabad,P009,Pen Set,Stationery,4,149,45,0.0
